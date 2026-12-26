@@ -1,0 +1,51 @@
+name: harness
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # 两个执行器读同一份 harness.config.json，结论必须一致。
+  # 这样做的意义：证明规则不依赖某一种语言或工具，换执行器规矩不变。
+  harness-node:
+    name: 结构自检 · Node 执行器
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '20'
+      - name: check-harness.mjs
+        run: node scripts/check-harness.mjs
+
+  harness-python:
+    name: 结构自检 · Python 执行器
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: check-harness.py
+        run: python scripts/check-harness.py
+
+  project-gates:
+    name: 项目门禁
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: npm --prefix frontend ci
+      - run: python -m pip install -r backend/requirements.txt
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run lint
