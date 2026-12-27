@@ -1,0 +1,8 @@
+Opener: BUTTON 写入键值
+Write after paint: BUTTON 关闭
+Write after Esc and paint: BODY ChronoKV本地
+Tab 1: BODY ChronoKV本地
+Tab 2: BUTTON 刷新
+Tab 3: BUTTON 写入键值
+Delete dialog background click: +0 snapshot, +0 mutations; Esc and refresh: +1 snapshot, +0 mutations
+390x844 dialog fits: {"x":17,"y":270.5,"width":356,"height":303}

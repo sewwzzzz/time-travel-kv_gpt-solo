@@ -1,0 +1,21 @@
+Browser 159.0.8154.113
+initial v3, snapshot requests 1
+Tab #1 BUTTON 刷新
+Tab #2 BUTTON 写入键值
+Write on Enter: BUTTON 关闭
+Tab: INPUT 例如 theme
+Shift+Tab: BUTTON 关闭
+Write Esc: BODY ChronoKV本地服务已连接
+Next Tab: BODY ChronoKV本地服务已连接
+Edit initial focus: BUTTON 关闭
+Delete focus: BUTTON 关闭
+Delete Esc: BODY ChronoKV本地服务已连接
+Rollback on Enter: BUTTON 关闭
+Rollback Tab: SELECT 选择要恢复的历史版本v2 · 
+Tab sequence: BUTTON 取消 / BUTTON 确认回滚 / BODY ChronoKV本地服务已连接 / BUTTON 关闭 / SELECT 选择要恢复的历史版本v2 ·  / BUTTON 取消
+Native dialog: background click +0 snapshot, +0 rollback, still v0 selected
+Rollback Esc: BODY ChronoKV本地服务已连接
+Next Tab: BODY ChronoKV本地服务已连接
+After close: injected 503 locked changes, next real 200 unlocked, no old target, no rollback
+Real 409: [{"version":0,"expected_version":3}]; unchanged; Enter no repeat; refreshed v4
+Mobile horizontal overflow: 0 px; errors: []

@@ -10,9 +10,21 @@
 
 ---
 
-## 这是什么
+## 运行本地键值工作台
 
-这是一个**项目模板**，但它交付的不是能跑起来的业务代码，而是一套**方法论的落地文件**。
+使用已备好依赖的 Node.js 22+ 与 Python 3.13 环境。前端依赖见 frontend/package-lock.json，后端见 backend/requirements.txt。离线安装可使用 npm --prefix frontend ci --offline 和 python -m pip install --no-index --find-links 本地轮子目录 -r backend/requirements.txt，分别需要完整 npm 缓存和本地 Python 安装包。
+
+在仓库根目录开两个终端，分别执行 `npm run dev:backend` 和 `npm run dev:frontend`。打开 [本地工作台](http://localhost:5173/)（端口以 Vite 输出为准）。后端使用 127.0.0.1:8000。应用不需要外部服务。
+
+点击「写入键值」新增或覆盖，点击键名读取与编辑。删除后可在「已删除」查看历史。时间线的「回滚」会恢复整个库并永久移除目标之后的记录，v0 是空库。新写入继续分配未用过的版本号。数据保存在仓库 data/store.sqlite3，停止服务后可备份整个 data/。仅供本机使用，无登录或加密。
+
+[接口契约](contracts/api.md) · [设计取舍](docs/changes/0006-versioned-kv/02-设计.md) · [验收证据](docs/changes/0006-versioned-kv/04-验证.md)
+
+## 仓库模板说明
+
+以下是原始模板的使用资料，当前项目在模板上实现了上面的键值应用。
+
+模板提供工程规范、流程文档和自动化检查。
 
 复制这个目录，改一份配置文件，你的新项目立刻自带：
 

@@ -26,8 +26,8 @@
 | `docs/00-guide/文档规范.md` | 三层模型、命名、文档头、状态机、冻结 / 取代 / 归档 |
 | `docs/00-guide/快速上手.md` | 30 分钟接入清单、上传前检查 |
 | `docs/10-architecture/红线与约束.md` | 硬红线唯一真源（含自动检查列，`auto` 必须点名门禁） |
-| `docs/10-architecture/架构总览.md` | 系统当前结构（模板为占位，接入后填） |
-| `docs/10-architecture/接口契约.md` | 对外接口与错误码（模板为占位，接入后填） |
+| `docs/10-architecture/架构总览.md` | 本地键值存储的系统结构与事务边界 |
+| `docs/10-architecture/接口契约.md` | 键值 API 契约和错误处理索引 |
 | `docs/20-reference/实现现状与已知差异.md` | 冲突裁决规则 + 差异登记表 |
 | `docs/20-reference/方法论出处.md` | SDD / Harness / 开放标准的调研出处 |
 | `docs/20-reference/成本模型与裁剪纪律.md` | 固定开销、回本点、别用场景、两层裁剪、按需加载、不承诺省 token |
@@ -46,6 +46,7 @@
 | ADR-0001 | 采用三层文档治理与 SDD 流程 | accepted |
 | ADR-0002 | 门禁覆盖补强与成本口径 | accepted |
 | ADR-0003 | 首发版本重发的取舍 | accepted |
+| ADR-0004 | [本地键值版本与回滚](decisions/0004-本地键值版本与回滚.md) | proposed |
 
 新 ADR 从 `0001` 起顺序编号，模板在 `docs/templates/adr-template.md`。
 
@@ -64,6 +65,7 @@
 | 0003 | 补一页说明，讲清接入后哪些文件能删、哪些不能删 | done | 迷你 | 2026-12-04 | `docs/changes/0003-file-disposition-guide/`，已推送，并随 `v1.0.0` 重发并入首发版本（见 `CHG-0004`） |
 | 0004 | 重发 v1.0.0，把首发后补充的内容并入首发版本 | done | 完整 | 2026-12-04 | `docs/changes/0004-reissue-v100/`，维护者授权后发布，ADR-0003 已接受 |
 | 0005 | 补一页高质量代码约束接入指南，并在引导中提醒使用者添加 | draft | 迷你 | 2026-12-26 | `docs/changes/0005-high-quality-code-constraints/`，待人评审批准 |
+| 0006 | 本地键值存储与全局版本回滚 | review | 完整 | 2026-12-27 | [CHG-0006](changes/0006-versioned-kv/README.md)，待人工评审 |
 
 填好的完整流程范本见 `examples/0001-example-full/`。新包编号取上表最大值 +1，命名 `NNNN-短横线英文标题`。
 

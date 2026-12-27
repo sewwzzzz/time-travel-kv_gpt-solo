@@ -2,9 +2,11 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
+const proxy = { '/api': 'http://127.0.0.1:8000', '/health': 'http://127.0.0.1:8000' };
+
 export default defineConfig({
   plugins: [react()],
-  test: {
-    include: ['src/**/*.test.ts', 'src/**/*.test.tsx'],
-  },
+  server: { proxy },
+  preview: { proxy },
+  test: { include: ['src/**/*.test.ts', 'src/**/*.test.tsx'] },
 });

@@ -1,0 +1,26 @@
+Browser 159.0.4402.78
+initial v3, snapshot requests 1
+Tab #1 BUTTON 刷新
+Tab #2 BUTTON 写入键值
+Write on Enter: INPUT 例如 theme
+Tab: TEXTAREA 输入字符串，留空将写入空字符串
+Shift+Tab: INPUT 例如 theme
+Write Esc: BUTTON 写入键值
+Next Tab: INPUT 搜索键名
+.item button.mono Esc restored
+.item .actions .link Esc restored
+.timeline .summary button.mono Esc restored
+.timeline li:last-child button Esc restored
+Edit initial focus: TEXTAREA 输入字符串，留空将写入空字符串
+Delete focus: BUTTON 关闭
+Delete Esc: BUTTON 删除 Alpha
+Rollback on Enter: BUTTON 关闭
+Rollback Tab: SELECT 选择要恢复的历史版本v2 · 
+Tab sequence: BUTTON 取消 / BUTTON 确认回滚 / BODY ChronoKV本地服务已连接 / BUTTON 关闭 / SELECT 选择要恢复的历史版本v2 ·  / BUTTON 取消
+Native dialog: background click +0 snapshot, +0 rollback, still v0 selected
+Rollback Esc: BUTTON 回滚版本
+Next Tab: BUTTON Alpha
+After close: injected 503 locked changes, next real 200 unlocked, no old target, no rollback
+Real 409: [{"version":0,"expected_version":3}]; unchanged; Enter no repeat; refreshed v4
+Save returned to Write; deleted opener returned to Refresh
+Mobile horizontal overflow: 0 px; errors: []

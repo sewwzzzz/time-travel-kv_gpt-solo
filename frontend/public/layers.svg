@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="210" viewBox="0 0 660 210" fill="none">
+<defs>
+  <pattern id="grid" width="92" height="46" patternUnits="userSpaceOnUse"><path d="M0 0L92 46M0 46L92 0" stroke="#869fff" stroke-opacity=".16"/></pattern>
+  <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/></linearGradient>
+  <mask id="mask"><rect width="660" height="210" fill="url(#fade)"/></mask>
+  <linearGradient id="edge"><stop stop-color="#467bff"/><stop offset=".49" stop-color="#2647d6"/><stop offset=".52" stop-color="#132ab3"/><stop offset="1" stop-color="#4162ff"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6ce1ff"/><stop offset=".55" stop-color="#5587ff"/><stop offset="1" stop-color="#6442ff"/></linearGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+  <g id="plate">
+    <path d="M-97 0v12q0 5 8 9l75 37q14 7 28 0l75-37q8-4 8-9V0" fill="url(#edge)" stroke="#79baff" stroke-width="1.2"/>
+    <path d="M-89 -8L-14 -45Q0 -52 14 -45L89 -8Q105 0 89 8L14 45Q0 52 -14 45L-89 8Q-105 0 -89 -8Z" stroke="#b5ebff" stroke-width="1.5" fill="url(#glass)"/>
+    <path d="M-89 9l75 37q14 7 28 0l75-37" stroke="#64e5ff" stroke-width="4" filter="url(#glow)"/>
+    <path d="M-82 17l8 4m5 2.5 7 3.5" stroke="#9dfaff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g id="pin"><circle r="7" fill="#5197ff" filter="url(#glow)"/><circle r="3" fill="#b6f6ff"/></g>
+</defs>
+<g mask="url(#mask)"><rect width="660" height="210" fill="url(#grid)"/>
+<path d="M0 46l184 92h92l115-57M138 0l92 46h92l69 35M115 218l138-69h46l161-81 68 35h46l92-46M414 69l92-46h46l92-46M437 126l92 46h46l92 46M644 92l-92 46h-46l-46-23" stroke="#659cff" stroke-opacity=".8" stroke-width="1.2"/>
+<use href="#pin" x="184" y="138"/><use href="#pin" x="230" y="46"/><use href="#pin" x="552" y="138"/><use href="#pin" x="552" y="23"/><use href="#pin" x="575" y="172"/><use href="#pin" x="253" y="149"/></g>
+<g transform="translate(405 62)">
+<ellipse cy="91" rx="90" ry="37" fill="#141dd5" filter="url(#glow)" opacity=".46"/>
+<use href="#plate" y="68" opacity=".72"/><use href="#plate" y="34" opacity=".9"/><use href="#plate"/>
+<g transform="matrix(1 .5 -1 .5 0 0)" stroke="#fff" stroke-width="5" stroke-linecap="round">
+<path d="M-11-21h-4q-6 0-6 6v8q0 7-7 7 7 0 7 7v8q0 6 6 6h4M11-21h4q6 0 6 6v8q0 7 7 7-7 0-7 7v8q0 6-6 6h-4"/>
+</g></g></svg>

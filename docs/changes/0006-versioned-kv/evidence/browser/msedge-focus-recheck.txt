@@ -1,0 +1,13 @@
+msedge 159.0.4402.78 / Playwright Core 1.66.1
+Tab x2 -> Write / Enter -> key / Tab -> value / Shift+Tab -> key / Esc -> Write / Tab -> Search
+Edit -> textarea / Esc -> same opener
+Key -> textarea / Esc -> same opener
+History -> [aria-label="关闭"] / Esc -> same opener
+Timeline history -> [aria-label="关闭"] / Esc -> same opener
+Delete -> [aria-label="关闭"] / Esc -> same opener
+Rollback -> [aria-label="关闭"] / Esc -> same opener
+Rollback v0 -> [aria-label="关闭"] / Esc -> same opener
+Close and Cancel -> same opener. Background refresh while modal: 0 requests.
+390x844: write + rollback focus OK; overflow 0px
+503 lock + recovery OK. Real 409 -> no duplicate on Enter / Esc -> Refresh / Enter -> unlocked
+Save -> Write / removed opener -> Refresh / page errors 0
