@@ -261,6 +261,8 @@ time-travel-kv_gpt-solo/
 
 ## 致谢与出处
 
+本仓库基于程序员人山开源的 [projectTemplateAI](https://github.com/houzhihoujue666/projectTemplateAI) 模板构建，致谢模板原作者（模板版权：© 2026 程序员人山，MIT 许可证）。
+
 本模板提炼自一个真实按企业级标准开发、并公开在 GitHub 的项目，方法论参考了 GitHub Spec Kit、AWS Kiro、AGENTS.md 开放标准、Agent Skills 规范，以及 OpenAI 与 Anthropic 关于 harness engineering 的公开文章。逐条出处见 `docs/20-reference/方法论出处.md`。
 
 > 做法不新，账变了：以前规范写给审计看，现在规范的第一读者是 AI，写完立刻兑现收益。
